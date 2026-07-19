@@ -1,6 +1,6 @@
 cask "pharos" do
-  version "0.11.0"
-  sha256 "e682e441b2171a934bac72d752ff31e04e60990cd20410cbb161a7f99b4b77b4"
+  version "0.11.1"
+  sha256 "d5f83a108098ded0d9ebe8427eed9c960adf643ecccc11175c20b66e955c4a30"
 
   url "https://github.com/baixianger/pharos/releases/download/v#{version}/Pharos-#{version}.dmg"
   name "Pharos"
