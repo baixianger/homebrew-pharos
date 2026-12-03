@@ -13,4 +13,4 @@ Apple Silicon, macOS 13 or later. Setup signs in, enrolls this Mac, starts its b
 
 Use `pharos-node status`, `stop`, `start`, `restart` or `uninstall`. Service uninstall preserves identity and data. Full instructions: [Node installation](https://github.com/baixianger/pharos/blob/main/docs/node-installation.md).
 
-The legacy Swift desktop cask is retired and disabled. Install the Node Formula above without `--cask`.
+The legacy Swift desktop cask is retired and removed. Install the Node Formula above without `--cask`.
