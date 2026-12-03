@@ -1,4 +1,5 @@
 cask "pharos" do
+  disable! date: "2026-12-03", because: "the Swift app is retired; use the Pharos Node formula"
   version "0.11.1"
   sha256 "d5f83a108098ded0d9ebe8427eed9c960adf643ecccc11175c20b66e955c4a30"
 
@@ -14,7 +15,6 @@ cask "pharos" do
   app "Pharos.app"
 
   zap trash: [
-    "~/Library/Application Support/Pharos",
     "~/Library/Caches/me.pai.pharos",
     "~/Library/HTTPStorages/me.pai.pharos",
     "~/Library/Preferences/me.pai.pharos.plist",
