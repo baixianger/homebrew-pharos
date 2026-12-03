@@ -1,9 +1,9 @@
 class Pharos < Formula
   desc "Personal coding-agent Node with a persistent Server connection"
   homepage "https://github.com/baixianger/pharos"
-  url "https://github.com/baixianger/pharos/releases/download/v2.0.1/pharos-darwin-arm64.tar.gz"
-  version "2.0.1"
-  sha256 "1d01dc62f6b0b7491b4938dbcfbf536eb1cf4f72f21a4798e260f65b0ada496d"
+  url "https://github.com/baixianger/pharos/releases/download/v2.0.2/pharos-darwin-arm64.tar.gz"
+  version "2.0.2"
+  sha256 "488c3f98224acecb6dbc9f4d82e688006fed592ca0a855f6ff18d00964463ea9"
   license "MIT"
 
   depends_on arch: :arm64
@@ -26,8 +26,8 @@ class Pharos < Formula
     run [opt_bin/"pharos-node", "run"]
     keep_alive true
     environment_variables PATH: "#{Dir.home}/.local/bin:#{Dir.home}/.cargo/bin:#{std_service_path_env}"
-    log_path "#{Dir.home}/Library/Application Support/Pharos/node-service/node.log"
-    error_log_path "#{Dir.home}/Library/Application Support/Pharos/node-service/node.log"
+    log_path "#{Dir.home}/Library/Application Support/PharosNode/node.log"
+    error_log_path "#{Dir.home}/Library/Application Support/PharosNode/node.log"
   end
 
   test do
