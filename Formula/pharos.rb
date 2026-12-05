@@ -1,9 +1,11 @@
+require "json"
+
 class Pharos < Formula
   desc "Personal coding-agent Node with a persistent Server connection"
   homepage "https://github.com/baixianger/pharos"
-  url "https://github.com/baixianger/pharos/releases/download/v2.0.2/pharos-darwin-arm64.tar.gz"
-  version "2.0.2"
-  sha256 "488c3f98224acecb6dbc9f4d82e688006fed592ca0a855f6ff18d00964463ea9"
+  url "https://github.com/baixianger/pharos/releases/download/v2.0.4/pharos-darwin-arm64.tar.gz"
+  version "2.0.4"
+  sha256 "181885a2ff2c75f0660b62e0c644dd8a964ce8f1d3b9cb50d5bc0fc257f02618"
   license "MIT"
 
   depends_on arch: :arm64
@@ -12,6 +14,11 @@ class Pharos < Formula
 
   def install
     libexec.install Dir["*"]
+    (libexec/"INSTALLATION.json").write JSON.pretty_generate({
+      schemaVersion: 1,
+      manager: "homebrew",
+      entrypoint: (opt_libexec/"bin/pharos").to_s,
+    })
     bin.install_symlink libexec/"bin/pharos"
     (bin/"pharos-node").write_env_script libexec/"bin/pharos-node",
       PHAROS_SERVICE_MANAGER: "homebrew",
