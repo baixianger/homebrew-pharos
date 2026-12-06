@@ -3,9 +3,9 @@ require "json"
 class Pharos < Formula
   desc "Personal coding-agent Node with a persistent Server connection"
   homepage "https://github.com/baixianger/pharos"
-  url "https://github.com/baixianger/pharos/releases/download/v2.0.9/pharos-darwin-arm64.tar.gz"
-  version "2.0.9"
-  sha256 "8b95359ed8d0c2e3b68bca8a6e6d3584f7a9fea64c7bc73e6cc62f636c9a8c76"
+  url "https://github.com/baixianger/pharos/releases/download/v2.0.10/pharos-darwin-arm64.tar.gz"
+  version "2.0.10"
+  sha256 "d0c98452ebd638863d40488d92ba39cb8aaf5080e338b31e5f3b43dc6823fa31"
   license "MIT"
 
   depends_on arch: :arm64
